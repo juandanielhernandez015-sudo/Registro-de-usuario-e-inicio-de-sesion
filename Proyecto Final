@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Registro e Inicio de Sesión</title>
+</head>
+<body>
+  <h1>Formulario de Registro e Inicio de Sesión</h1>
+
+  <h2>Registro de Usuario</h2>
+  <form action="inicio.html" method="post">
+    <fieldset>
+      <legend>Datos Personales:</legend>
+
+      <label for="nombre">Nombre completo:</label><br>
+      <input type="text" name="nombre" name="nombre" placeholder="Introduzca el nombre completo" required><br><br>
+
+      <label for="correo">Correo electrónico:</label><br>
+      <input type="email" name="correo" name="correo" placeholder="ejemplo@gmail.com" required><br><br>
+
+      <label for="telefono">Teléfono:</label><br>
+      <input type="tel" name="telefono" name="telefono" placeholder="123-456-7890"><br><br>
+    </fieldset>
+
+    <fieldset>
+      <legend>Datos de la Cuenta:</legend>
+
+      <label for="usuario">Nombre de usuario:</label><br>
+      <input type="text" name="usuario" name="usuario" placeholder="Introduzca su Usuario" required><br><br>
+
+      <label for="contraseña">Contraseña:</label><br>
+      <input type="password" name="contraseña" name="contraseña" placeholder="Introduzca la contraseña" required><br><br>
+
+      <label for="confirmar">Confirmar contraseña:</label><br>
+      <input type="password" name="confirmar" name="confirmar" placeholder="Repite tu contraseña" required><br><br>
+    </fieldset>
+
+    <fieldset>
+      <legend>Preferencias:</legend>
+
+      <label for="postre">Postre favorito:</label><br>
+      <select name="postre" name="postre">
+        <option value="cheesecake">Cheesecake</option>
+        <option value="mousse">Mousse</option>
+        <option value="reposteria">Repostería</option>
+        <option value="postres_frios">Postres fríos</option>
+        <option value="extras_dulces">Extras dulces</option>
+      </select><br><br>
+
+      <label>¿Deseas recibir promociones?</label><br>
+      <input type="radio" name="si" name="promociones" value="si">
+      <label for="si">Sí</label><br>
+      <input type="radio" name="no" name="promociones" value="no">
+      <label for="no">No</label><br><br>
+
+      <label for="comentarios">Comentarios o gustos:</label><br>
+      <textarea name="comentarios" name="comentarios" rows="3" cols="40" placeholder="Me encantan los postres con chocolate y frutas rojas."></textarea><br><br>
+    </fieldset>
+
+    <input type="checkbox" name="terminos" name="terminos" required>
+    <label for="terminos">Acepto los términos y condiciones</label><br><br>
+
+    <input type="submit" value="Registrar usuario">
+    <input type="reset" value="Limpiar formulario">
+  </form>
+
+  <hr>
+
+  <h3>Inicio de Sesión</h3>
+  <form action="principal.html" method="post">
+    <fieldset>
+      <legend>Datos de Acceso:</legend>
+
+      <label for="login_usuario">Usuario o correo:</label><br>
+      <input type="text" name="login_usuario" name="login_usuario" placeholder="Introduzca usuario o correo" required><br><br>
+
+      <label for="login_contraseña">Contraseña:</label><br>
+      <input type="password" name="login_contraseña" name="login_contraseña" placeholder="Introduzca la contraseña" required><br><br>
+    </fieldset>
+
+    <input type="submit" value="Ingresar">
+    <input type="reset" value="Limpiar"><br><br>
+
+    <p>¿No tienes cuenta? Regístrate en el formulario anterior.</p>
+  </form>
+</body>
+</html>
